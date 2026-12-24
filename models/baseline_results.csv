@@ -1,0 +1,5 @@
+model,precision,recall,f1,pr_auc
+LogReg (class weights),0.0557,0.8737,0.1047,0.6752
+RandomForest (plain),0.9722,0.7368,0.8383,0.7936
+RandomForest (class weights),0.9855,0.7158,0.8293,0.8047
+RandomForest (SMOTE),0.9136,0.7789,0.8409,0.804

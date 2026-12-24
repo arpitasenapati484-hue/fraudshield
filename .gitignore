@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# data (too big, users download it from Kaggle)
+data/
+
+# MLflow local files
+mlruns/
+mlartifacts/
+mlflow.db
+
+# big model files (not needed to read the project)
+models/*.pt
+models/baseline_best.joblib
